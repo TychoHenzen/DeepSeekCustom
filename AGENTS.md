@@ -123,5 +123,5 @@ Keep this file short enough for Codex instruction discovery. Put architecture na
 - Use `/refine-backlog-item` to research and move one issue to status `Todo`.
 - Use `/next-ticket` to implement and push one issue branch.
 - Use `/submit-draft-pr` to create the draft pull request.
-- Review is read-only until the user explicitly accepts selected findings or completion.
+- A reviewer agent runs the review on its own and posts its findings, and the finding cap stays as it is. Then one fix pass checks each finding against the current code and applies the ones that hold up. Use `/complete-pr` to merge once the required checks pass. The owner does not need to accept the findings first.
 - Use `/complete-pr` for ready, merge, linked-issue confirmation, and branch deletion.
